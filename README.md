@@ -1,29 +1,99 @@
-
-<h1 align="center">Hi 👋, I'm Mohamed Essam</h1>
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6ED9FF&&width=500&vCenter=true&width=435&lines=Software+engineer%7CWeb+developer" alt="Typing SVG" />
-</div>
 
-<img align="right" alt="coding" width="200" src="https://media1.giphy.com/media/zhYSVCirREeIZtONCI/200.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mohamed23220033&label=Profile%20views&color=0e75b6&style=flat" alt="mohamed23220033" /> </p>
+# Hi 👋, I'm Mohamed Essam Sayed
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6ED9FF&center=true&vCenter=true&width=435&lines=Software+Engineer;Web+Developer;Power+Platform+Developer;ICPC+Programming+Mentor" alt="Typing SVG" />
 
-
-
-- 📫 How to reach me **mohamedessam2322003@gmail.com**
-
-- ⚡ Fun fact **I am Funny**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/mohamed-essam-816ba1195" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mohamed-essam-816ba1195" height="30" width="40" /></a>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=mohamed23220033&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a>  </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mohamed23220033&show_icons=true&locale=en&layout=compact" alt="mohamed23220033" /></p>
+## 👨‍💻 About me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mohamed23220033&show_icons=true&locale=en" alt="mohamed23220033" /></p>
+- 🎓 **B.Sc. Computer Science (2025)** — Faculty of Engineering, Ahram Canadian University
+- 💼 **Freelance Power Platform Developer** (2024 — Present) — building Power Apps and Automate workflows on Microsoft cloud services, turning manual processes into secure, user-centric applications
+- 🧑‍🏫 **Programming Mentor & ICPC/ECPC-qualified** competitive programmer — algorithms, data structures, and problem-solving with C++ and Python
+- 🌱 I enjoy designing **complete software solutions** — from requirements through development, testing, and delivery
+- 📫 How to reach me: **mohamedessam2322003@gmail.com**
+- ⚡ Fun fact: I turn messy code into clean, readable code 👑
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mohamed23220033&" alt="mohamed23220033" /></p>
+## 🔗 Connect with me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/mohamed-essam-816ba1195"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mohamedessam2322003@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mohamed23220033.github.io"><img src="https://img.shields.io/badge/Portfolio-2A3F54?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+</p>
+
+## 🛠️ Languages & tools
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Frameworks & libraries**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+**Databases, cloud & tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Power Platform](https://img.shields.io/badge/Power_Platform-742774?style=for-the-badge&logo=microsoftpowerapps&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+
+**Design & other**
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+
+## 🚀 Featured projects
+
+| Project | What it is |
+| --- | --- |
+| 🤖 [INMOOV Robot Website](https://github.com/mohamed23220033/inmoov) | Interactive React website for the INMOOV life-size 3D-printed humanoid robot, with object-tracking simulation and visualizations — [live site](https://mohamed23220033.github.io/inmoov/) |
+| 👑 [Code Master](https://github.com/mohamed23220033/code-master) | An AI agent skill that helps developers improve their code: review, refactor, secure, optimize, and learn why it is better |
+| 🌐 [Portfolio](https://mohamed23220033.github.io) | Personal portfolio website built with HTML, CSS & JavaScript — [live site](https://mohamed23220033.github.io) |
+| 🐍 [Python-Gui-APP](https://github.com/mohamed23220033/Python-Gui-APP) | Python GUI application project |
+
+More experiments live on [my repositories](https://github.com/mohamed23220033?tab=repositories) — including JavaScript store projects ([Muscle-Store](https://github.com/mohamed23220033/Muscle-Store), [Air-Store](https://github.com/mohamed23220033/Air-Store)) and front-end coursework.
+
+## 📜 Certifications & achievements
+
+- 🏆 **ICPC/ECPC Qualification** — Collegiate Programming (2022)
+- 📘 **Advanced React** & **JavaScript** — Meta (2024)
+- 🌐 **HTML, CSS, and JavaScript for Web Developers** — Johns Hopkins University (2023)
+- 🐍 **Python** — Cisco Networking Academy (2023)
+- 🤖 **Introduction to Artificial Intelligence and Applications** — Zewail City (2023)
+- 👁️ **OpenCV Bootcamp** — OpenCV University (2025)
+
+Full list with dates on [my portfolio](https://mohamed23220033.github.io/#certifications).
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mohamed23220033&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=mohamed23220033&layout=compact&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
+
+---
+
+<p align="center"><i>Thanks for stopping by — feel free to explore my repos and reach out! 👋</i></p>

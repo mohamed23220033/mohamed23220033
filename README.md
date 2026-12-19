@@ -4,9 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6ED9FF&center=true&vCenter=true&width=435&lines=Software+Engineer;Web+Developer;Power+Platform+Developer;ICPC+Programming+Mentor" alt="Typing SVG" />
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=mohamed23220033&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+**Software Solutions Engineer · Giza, Egypt · Open to opportunities**
 
 </div>
 
@@ -31,39 +29,21 @@
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,cpp,javascript,typescript,html,css" alt="Languages" />
 
 **Frameworks & libraries**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,nodejs,django,bootstrap,tailwind,sass,pandas" alt="Frameworks and libraries" />
 
 **Databases, cloud & tools**
 
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Power Platform](https://img.shields.io/badge/Power_Platform-742774?style=for-the-badge&logo=microsoftpowerapps&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,gcp,azure" alt="Databases, cloud and tools" />
 
 **Design & other**
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,arduino,matlab" alt="Design and other tools" />
+
+**Also:** Microsoft Power Platform (Power Apps · Power Automate) · OpenCV · GitHub Actions
 
 ## 🚀 Featured projects
 
@@ -71,10 +51,12 @@
 | --- | --- |
 | 🤖 [INMOOV Robot Website](https://github.com/mohamed23220033/inmoov) | Interactive React website for the INMOOV life-size 3D-printed humanoid robot, with object-tracking simulation and visualizations — [live site](https://mohamed23220033.github.io/inmoov/) |
 | 👑 [Code Master](https://github.com/mohamed23220033/code-master) | An AI agent skill that helps developers improve their code: review, refactor, secure, optimize, and learn why it is better |
+| 💪 [Muscle-Store](https://github.com/mohamed23220033/Muscle-Store) | Modern, responsive React e-commerce UI for gym supplements — whey, creatine, and mass gainers — [live demo](https://muscle-store.netlify.app/) |
+| 🛒 [Air-Store](https://github.com/mohamed23220033/Air-Store) | Interactive e-commerce storefront demo with product gallery, categories, hero slideshow, and cart preview — [live demo](https://mohamed23220033.github.io/Air-Store/) |
 | 🌐 [Portfolio](https://mohamed23220033.github.io) | Personal portfolio website built with HTML, CSS & JavaScript — [live site](https://mohamed23220033.github.io) |
 | 🐍 [Python-Gui-APP](https://github.com/mohamed23220033/Python-Gui-APP) | Python GUI application project |
 
-More experiments live on [my repositories](https://github.com/mohamed23220033?tab=repositories) — including JavaScript store projects ([Muscle-Store](https://github.com/mohamed23220033/Muscle-Store), [Air-Store](https://github.com/mohamed23220033/Air-Store)) and front-end coursework.
+More experiments live on [my repositories](https://github.com/mohamed23220033?tab=repositories).
 
 ## 📜 Certifications & achievements
 
@@ -90,9 +72,16 @@ Full list with dates on [my portfolio](https://mohamed23220033.github.io/#certif
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mohamed23220033&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=mohamed23220033&layout=compact&hide_border=true&langs_count=8" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mohamed23220033&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
 </p>
+
+## 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohamed23220033/mohamed23220033/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohamed23220033/mohamed23220033/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/mohamed23220033/mohamed23220033/output/github-contribution-grid-snake.svg" />
+</picture>
 
 ---
 
